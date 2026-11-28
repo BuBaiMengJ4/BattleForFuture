@@ -64,9 +64,9 @@ graph TD
 | **`BattleForFuture.msix`** | 已签名的 MSIX 安装包，双击安装即可 |
 | **Microsoft Store** | 一键安装，自动更新（推荐） |
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-%E4%B8%8B%E8%BD%BD-blue?logo=microsoftstore&logoColor=white)](https://apps.microsoft.com/detail/xxxxxxxxxxxx)
-
-> 链接占位：`https://apps.microsoft.com/detail/xxxxxxxxxxxx`（请替换为实际 Store 商品 ID）
+<a href="https://get.microsoft.com/installer/download/9pbljz43pc7r?referrer=appbadge" target="_self" >
+	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
+</a>
 
 ### macOS
 1. 下载 `BattleForFuture.dmg`（**未签名**版本）
