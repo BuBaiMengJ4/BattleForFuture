@@ -78,23 +78,13 @@ graph TD
 
 | 发行版 / 场景 | 安装包 | 安装方式 |
 | --- | --- | --- |
-| **Ubuntu / Debian** | `BattleForFuture.deb` | `sudo apt install ./BattleForFuture.deb` |
-| **RedHat / Fedora / openSUSE** | `BattleForFuture.rpm` | `sudo dnf install ./BattleForFuture.rpm` |
-| **通用（免安装）** | `BattleForFuture.AppImage` | `chmod +x BattleForFuture.AppImage && ./BattleForFuture.AppImage` |
-| **便携 / 源码包** | `BattleForFuture.pst.tar.gst` | 解压后运行 `./BattleForFuture` |
+| **Ubuntu / Debian** | `BattleForFuture.deb` | `sudo apt install ./BattleForFuture-Linux-x86_64.deb` |
+| **RedHat / Fedora / openSUSE** | `BattleForFuture.rpm` | `sudo dnf install ./BattleForFuture-Linux-x86_64.rpm` |
+| **通用（免安装）** | `BattleForFuture.AppImage` | `chmod +x BattleForFuture.AppImage && ./BattleForFuture-Linux-x86_64.AppImage` |
+| **便携 / 源码包** | `BattleForFuture-Linux-x86_64.pst.tar.gst` | 解压后运行 `./BattleForFuture` |
 
 > 确保已安装 Qt 6 运行库与 xcb 平台插件。
 > 若你的 X11 会话确实有合成器但被判定为不支持，可设置环境变量 `BFF_ASSUME_COMPOSITED=1` 强制启用透明。
-
-### HarmonyOS PC
-1. 下载**已签名**的 `BattleForFuture.hap`
-2. 方式一：通过应用市场一键安装（推荐）
-
-[![HarmonyOS AppGallery](https://img.shields.io/badge/HarmonyOS%20AppGallery-%E5%BA%94%E7%94%A8%E5%B8%82%E5%9C%BA-E60012?logo=harmonyos&logoColor=white)](https://appgallery.huawei.com/app/xxxxxxxxxx)
-
-3. 方式二：使用 `hdc` 手动侧载已签名的 HAP
-
-> 链接占位：`https://appgallery.huawei.com/app/xxxxxxxxxx`（请替换为实际应用市场 ID）
 
 ## 使用教程
 ```
