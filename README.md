@@ -7,7 +7,6 @@
 ![Platform](https://img.shields.io/badge/Debian-D70A53?logo=debian&logoColor=white)
 ![Platform](https://img.shields.io/badge/RedHat-EE0000?logo=redhat&logoColor=white)
 ![Platform](https://img.shields.io/badge/ArchLinux-1793D1?logo=archlinux&logoColor=white)
-![Platform](https://img.shields.io/badge/HarmonyOS%20PC-E60012?logo=harmonyos&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-3.0-brightgreen)
 
 
